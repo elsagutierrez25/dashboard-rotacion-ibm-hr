@@ -17,12 +17,12 @@
 2. Quienes se fueron ganaban en promedio $4.787 al mes, frente a $6.833 de quienes se quedaron. La prueba estadística confirma que esta diferencia es real y es muy poco probable que sea casualidad.
 3. Entre quienes hacen horas extra se fue el 30,5%, frente al 10,4% de quienes no las hacen. La prueba confirma que existe una relación entre las horas extra y la salida de personal, y que es muy poco probable que sea casualidad.
    
-Estos hallazgos muestran asociaciones, no causas
+Estos hallazgos muestran asociaciones, no causas.
 
 ## Instalación y ejecución local
 ```bash
-git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-cd TU_REPOSITORIO
+git clone https://github.com/elsagutierrez25/dashboard-rotacion-ibm-hr.git
+cd dashboard-rotacion-ibm-hr
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -36,4 +36,4 @@ https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
 Archivo incluido como `dataset.csv` (1.470 registros, 35 variables; datos ficticios).
 
 ## Autora
-Elsa Rubiela Gutiérrez Barrera · Programación para el análisis de datos (203008069) · UNAD · Fecha: __/12/2026
+Elsa Rubiela Gutiérrez Barrera · Programación para el análisis de datos (203008069) · UNAD · Fecha: 06/12/2026
