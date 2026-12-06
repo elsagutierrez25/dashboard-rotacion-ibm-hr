@@ -3,7 +3,11 @@
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_DE_TU_APP)
 
 ## Descripción
-<!-- TODO (Elsa): escribe 2-3 párrafos con tus palabras: de qué trata el análisis, qué dataset usaste y por qué lo elegiste (puedes apoyarte en la introducción de tu Tarea 3). -->
+Este proyecto es un dashboard interactivo que analiza la rotación de personal, es decir, por qué algunos empleados dejan la empresa y otros permanecen. Está pensado para que cualquier persona, sin conocimientos técnicos, pueda explorar los datos mediante filtros y gráficos fáciles de entender. Se organiza en cuatro secciones: exploración de datos, visualizaciones, validación estadística y hallazgos.
+
+Utilicé el dataset IBM HR Analytics Employee Attrition & Performance, que reúne información de 1.470 empleados (datos ficticios) y 35 variables, como departamento, edad, ingreso mensual, horas extra y si la persona dejó la empresa. Elegí este conjunto de datos porque permite analizar diferentes factores relacionados con la rotación de personal, como los ingresos, las horas extra, la antigüedad y la satisfacción laboral. Además, ya lo había trabajado en la Tarea 3, por lo que quise continuar con ese análisis y profundizar en los resultados mediante un dashboard interactivo.
+
+En el análisis comparo a quienes se fueron con quienes permanecieron en la empresa, y reviso si las diferencias en los ingresos y las horas extra son significativas o podrían deberse a la casualidad, utilizando dos pruebas estadísticas. Finalmente, los resultados se presentan en un lenguaje sencillo en la sección de hallazgos, para facilitar su comprensión.
 
 ## Captura del dashboard
 ![Captura del dashboard](captura.png)
