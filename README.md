@@ -9,13 +9,15 @@
 ![Captura del dashboard](captura.png)
 
 ## Dashboard publicado
-👉 URL_DE_TU_APP
+👉 https://dashboard-rotacion-ibm-hr-mjebnzfjcfli3oxugkt4lj.streamlit.app
 
 ## Hallazgos principales
 <!-- TODO: 3-5 puntos concisos, con tus palabras -->
-1. 
-2. 
-3. 
+1. De los 1.470 empleados, el 16,1% dejó la empresa (aproximadamente 16 de cada 100).
+2. Quienes se fueron ganaban en promedio $4.787 al mes, frente a $6.833 de quienes se quedaron. La prueba estadística confirma que esta diferencia es real y es muy poco probable que sea casualidad.
+3. Entre quienes hacen horas extra se fue el 30,5%, frente al 10,4% de quienes no las hacen. La prueba confirma que existe una relación entre las horas extra y la salida de personal, y que es muy poco probable que sea casualidad.
+   
+Estos hallazgos muestran asociaciones, no causas
 
 ## Instalación y ejecución local
 ```bash
